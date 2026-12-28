@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Weather</h1>
+    <form id="form">
+      <input id="city" aria-label="City name" placeholder="City name, e.g. London">
+      <button type="submit">Search</button>
+    </form>
+    <p id="status" role="status"></p>
+    <section id="result" hidden>
+      <h2 id="place"></h2>
+      <p id="temp"></p>
+      <p id="details"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
